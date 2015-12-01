@@ -1,27 +1,28 @@
-# Geocoding Project Alessandro Sgrelli
-this is a textual description of what the classes of this project are gonna do.
+# Geocoso Project Alessandro Sgrelli
+this is the second version of my program Geocode Project.
 
 
 ***
-## GeocodingMeteo
+## Geocoso
 This is the main class, its purpose is to handle all the other classes so that the program can work.
 
-## SearchedLocation
+## Location
 This class has the purpose to get an input string from the user which will be the name or address of the location.
-Its attributes are a String type and two double type which will represent the coordinates of the location searched.
+Its attributes are a String type and two double types which will represent the coordinates of the location searched.
 
-## URLloader
-This class is the one used to create the URL both for getting the location coordinates and the weather. 
-To do so, I used a private static String which contains the API I needed, then I convert this URL into a String, I do an append method so both API and data and fixed together, and then I encode them to creare a new, more complete URL.
-This process is applied to both location coordinates and weather.
+## Weather
+With this class we are storing all the informations we need fro our studies.
+It uses String and Double attributes and it stores temperature felt, minimum and maximum, humidity, pressure, wind and most important the status of the weather.
 
-## XMLloader
-After a URL is created it is passed to this class which uses it to retrieve an XML document after granting the network connection.
+## CreateConnection
+This is one of the most important class of the program; it creates the connection between our computer and the web sites we need in order to be able to read our informations. It takes a String as an input and it transforms it in a URL address that retrieves an XML file from the APIs we used.
 
-## LocationHandler
-This class takes the XML document created from by XMLloader and through an XPath, it takes out all the information we need, with an XPathExpression. When we have all we need, this class uses a Node to save the information we just got and does a println so that the user can see the coordinates of the city he or she wanted.
+## XMLLocation
+This class uses an XPath to do a query on the location xml file from the Geocoding API. Using some XPathExpressions we are able to retrieve latitude, longitude and address of a specific place we are looking for, and after that, it stores those information in a Location instance we previously created.
 
-## Weather_extractor
-It basically takes an XML file from a weather-station site and with and XPath it does a query on it to retrieve the weather, altitude, temperature and humidity of the location we searched. The process is the same as the LocationHandler one.
+## XMLWeather
+This class has the purpose of finding and retrieving our informations with an XPath and some XPathExpressions. With the "findWeather" method, we are able to store all the things we need into a Weather instance and print them on the layout we created.
 
-
+## WeatherGraphic
+This is the graphic class of the program. It is composed by a fxml file and a GraphicController that we can use to personalize the entire program.
+To do so we need to download the fxml from this site: http://gluonhq.com/open-source/scene-builder/
