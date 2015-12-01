@@ -1,5 +1,6 @@
 # Geocoso Project Alessandro Sgrelli
-this is the second version of my program Geocode Project.
+This is the second version of my program Geocode Project.
+It's purpose is to recreate a weather retriever given the name of a city of place. When a name is given in, the program sends this information to googleMaps with some APIs, and it reads from that the latitude and longitude. then it sends these to the OpenWeather web sites and it retrieves the weather status, temperature, humidity, wind and pressure.
 
 
 ***
