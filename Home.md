@@ -27,3 +27,8 @@ This class has the purpose of finding and retrieving our informations with an XP
 ## WeatherGraphic
 This is the graphic class of the program. It is composed by a fxml file and a GraphicController that we can use to personalize the entire program.
 To do so we need to download the fxml from this site: http://gluonhq.com/open-source/scene-builder/
+
+
+
+***
+Go to the GitPage: http://alesgrelli.github.io/Geocoso3-continuation
